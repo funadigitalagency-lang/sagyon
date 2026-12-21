@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAGYON iGaming Group | Strategic iGaming Ecosystem</title>
+  <meta name="description" content="SAGYON iGaming Group develops specialized businesses across performance marketing, affiliate media, gaming technology and regulated iGaming. Strategic focus: Latam and Spain; Europe, Asia, the United States and Canada." />
+  <meta name="theme-color" content="#07090e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SAGYON iGaming Group | Intelligence Moves Quietly" />
+  <meta property="og:description" content="A strategic House of Brands across the iGaming ecosystem." />
+  <meta property="og:site_name" content="SAGYON iGaming Group" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, Cinzel & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#07090e',
+            surface: '#0d1118',
+            platinum: '#e2e8f0',
+            silverMuted: '#94a3b8',
+            gold: '#c5a059',
+            cyanIce: '#38bdf8',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            display: ['"Cinzel"', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+
+    /* Animated language and country ribbons */
+    .language-ribbons {
+      height: 26px;
+      display: grid;
+      grid-template-rows: 1fr;
+      overflow: hidden;
+      background: rgba(7, 9, 14, 0.98);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.18);
+    }
+    .language-ribbon {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+      overflow: hidden;
+      position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.035);
+    }
+    .language-ribbon:last-child { border-bottom: 0; }
+    .prince-track { position: relative; height: 80px; margin-bottom: 12px; }
+    .prince-walk { position: absolute; bottom: 0; left: 0; animation: prince-walk 12s linear infinite; }
+    @keyframes prince-walk {
+      0% { left: 0; transform: scaleX(1); }
+      49% { transform: scaleX(1); }
+      50% { left: calc(100% - 70px); transform: scaleX(-1); }
+      99% { transform: scaleX(-1); }
+      100% { left: 0; transform: scaleX(1); }
+    }
+    @media (prefers-reduced-motion: reduce) { .prince-walk { animation: none; } }
+
+    /* Show only the ribbon for the selected language */
+    html[lang="en"] .language-ribbon.es,
+    html[lang="es"] .language-ribbon.en { display: none; }
+    .ribbon-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      white-space: nowrap;
+      animation: ribbon-scroll 170s linear infinite;
+      will-change: transform;
+    }
+    .language-ribbon.es .ribbon-track {
+      animation-duration: 42s;
+      animation-direction: reverse;
+    }
+    .language-ribbon:hover .ribbon-track { animation-play-state: paused; }
+    .ribbon-content {
+      display: inline-flex;
+      align-items: center;
+      gap: 25px;
+      padding-right: 25px;
+      color: rgba(226,232,240,0.68);
+      font-size: 8px;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .ribbon-label {
+      color: #c5a059;
+      font-size: 8px;
+      letter-spacing: .22em;
+      font-weight: 700;
+    }
+    .ribbon-country { display: inline-flex; align-items: center; gap: 7px; }
+    .ribbon-country span:first-child { font-size: 13px; line-height: 1; }
+    @keyframes ribbon-scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ribbon-track { animation: none; }
+    }
+
+    /* Base Obsidian Styling */
+    body {
+      background-color: #07090e;
+      color: #e2e8f0;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Ambient Radial Lighting */
+    .ambient-hero {
+      background: radial-gradient(circle at 50% 15%, rgba(197, 160, 89, 0.08) 0%, rgba(56, 189, 248, 0.04) 28%, rgba(7, 9, 14, 0) 65%);
+    }
+
+    .grid-backdrop {
+      background-size: 72px 72px;
+      background-image:
+        linear-gradient(to right, rgba(226, 232, 240, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.02) 1px, transparent 1px);
+    }
+
+    /* Quiet-Luxury Glass Card */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(13, 17, 24, 0.88) 0%, rgba(7, 9, 14, 0.78) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(226, 232, 240, 0.07);
+      transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(197, 160, 89, 0.32);
+      box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.85);
+      transform: translateY(-2px);
+    }
+
+    /* Metallic Platinum Text */
+    .text-platinum-grad {
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 55%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulsing Map Nodes */
+    @keyframes pulseRing {
+      0% { transform: scale(0.8); opacity: 0.75; }
+      60% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+
+    .map-pulse {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: pulseRing 2.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+
+    /* Map Tooltip */
+    #map-tooltip {
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    /* Aphorism Fade */
+    .aphorism-fade {
+      transition: opacity 0.4s ease;
+    }
+
+    /* Riddle Accordion */
+    .riddle-answer {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, margin-top 0.35s ease;
+    }
+
+    .riddle-answer.open {
+      max-height: 260px;
+      opacity: 1;
+      margin-top: 1rem;
+    }
+
+    /* Custom Select Option Dark Mode */
+    select option {
+      background-color: #0d1118;
+      color: #e2e8f0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+    :focus-visible { outline: 2px solid #c5a059; outline-offset: 4px; }
+
+    /* Toast Transition */
+    #toast {
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#c5a059]/30 selection:text-white">
+
+  <!-- Subtle Background Grid -->
+  <div class="fixed inset-0 grid-backdrop pointer-events-none z-0 opacity-70" aria-hidden="true"></div>
+
+  <!-- Low-Opacity Quiet-Luxury iGaming & Strategic Watermarks -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-[0.025]" aria-hidden="true">
+    <!-- Top-Right Geometric Hexagon -->
+    <svg class="absolute -top-28 -right-28 w-[520px] h-[520px] text-platinum" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.6">
+      <polygon points="100,10 180,55 180,145 100,190 20,145 20,55" />
+      <polygon points="100,32 160,66 160,134 100,168 40,134 40,66" />
+      <circle cx="100" cy="100" r="24" />
+    </svg>
+    <!-- Mid-Left Playing Card Spade Silhouette -->
+    <svg class="absolute top-[36%] -left-24 w-80 h-80 text-platinum" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.7">
+      <path d="M50 10 C35 30, 12 42, 12 60 C12 73, 23 80, 35 76 C42 74, 46 69, 48 64 L44 88 L56 88 L52 64 C54 69, 58 74, 65 76 C77 80, 88 73, 88 60 C88 42, 65 30, 50 10 Z" />
+    </svg>
+    <!-- Mid-Right Playing Card Diamond Outline -->
+    <svg class="absolute top-[60%] -right-16 w-64 h-64 text-gold" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.7">
+      <polygon points="50,8 88,50 50,92 12,50" />
+      <polygon points="50,22 74,50 50,78 26,50" />
+    </svg>
+    <!-- Bottom-Left Chess Crown Silhouette -->
+    <svg class="absolute bottom-[8%] left-[8%] w-72 h-72 text-platinum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.45">
+      <path d="M4 17h16l1-9-5 3.5L12 4.5l-4 7L3 8l1 9z" />
+      <path d="M5 20h14" />
+    </svg>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#07090e]/95 backdrop-blur-md border-b border-white/[0.06]">
+    <div class="language-ribbons" aria-label="Country and language markets">
+      <div class="language-ribbon en" aria-label="English language markets">
+        <div class="ribbon-track"><div class="ribbon-content"><span class="ribbon-label">ENGLISH</span><span class="ribbon-country"><span>🇺🇸</span> UNITED STATES</span><span class="ribbon-country"><span>🇬🇧</span> UNITED KINGDOM</span><span class="ribbon-country"><span>🇨🇦</span> CANADA</span><span class="ribbon-country"><span>🇮🇪</span> IRELAND</span><span class="ribbon-country"><span>🇦🇺</span> AUSTRALIA</span><span class="ribbon-country"><span>🇳🇿</span> NEW ZEALAND</span><span class="ribbon-country"><span>🇲🇹</span> MALTA</span><span class="ribbon-country"><span>🇧🇸</span> BAHAMAS</span><span class="ribbon-country"><span>🇧🇧</span> BARBADOS</span><span class="ribbon-country"><span>🇧🇿</span> BELIZE</span><span class="ribbon-country"><span>🇯🇲</span> JAMAICA</span><span class="ribbon-country"><span>🇬🇾</span> GUYANA</span><span class="ribbon-country"><span>🇹🇹</span> TRINIDAD AND TOBAGO</span><span class="ribbon-country"><span>🇦🇬</span> ANTIGUA AND BARBUDA</span><span class="ribbon-country"><span>🇩🇲</span> DOMINICA</span><span class="ribbon-country"><span>🇬🇩</span> GRENADA</span><span class="ribbon-country"><span>🇰🇳</span> SAINT KITTS AND NEVIS</span><span class="ribbon-country"><span>🇱🇨</span> SAINT LUCIA</span><span class="ribbon-country"><span>🇻🇨</span> SAINT VINCENT AND THE GRENADINES</span><span class="ribbon-country"><span>🇧🇼</span> BOTSWANA</span><span class="ribbon-country"><span>🇨🇲</span> CAMEROON</span><span class="ribbon-country"><span>🇸🇿</span> ESWATINI</span><span class="ribbon-country"><span>🇬🇲</span> GAMBIA</span><span class="ribbon-country"><span>🇬🇭</span> GHANA</span><span class="ribbon-country"><span>🇰🇪</span> KENYA</span><span class="ribbon-country"><span>🇱🇸</span> LESOTHO</span><span class="ribbon-country"><span>🇱🇷</span> LIBERIA</span><span class="ribbon-country"><span>🇲🇼</span> MALAWI</span><span class="ribbon-country"><span>🇲🇺</span> MAURITIUS</span><span class="ribbon-country"><span>🇳🇦</span> NAMIBIA</span><span class="ribbon-country"><span>🇳🇬</span> NIGERIA</span><span class="ribbon-country"><span>🇷🇼</span> RWANDA</span><span class="ribbon-country"><span>🇸🇨</span> SEYCHELLES</span><span class="ribbon-country"><span>🇸🇱</span> SIERRA LEONE</span><span class="ribbon-country"><span>🇿🇦</span> SOUTH AFRICA</span><span class="ribbon-country"><span>🇸🇸</span> SOUTH SUDAN</span><span class="ribbon-country"><span>🇸🇩</span> SUDAN</span><span class="ribbon-country"><span>🇹🇿</span> TANZANIA</span><span class="ribbon-country"><span>🇺🇬</span> UGANDA</span><span class="ribbon-country"><span>🇿🇲</span> ZAMBIA</span><span class="ribbon-country"><span>🇿🇼</span> ZIMBABWE</span><span class="ribbon-country"><span>🇮🇳</span> INDIA</span><span class="ribbon-country"><span>🇵🇰</span> PAKISTAN</span><span class="ribbon-country"><span>🇵🇭</span> PHILIPPINES</span><span class="ribbon-country"><span>🇸🇬</span> SINGAPORE</span><span class="ribbon-country"><span>🇫🇯</span> FIJI</span><span class="ribbon-country"><span>🇰🇮</span> KIRIBATI</span><span class="ribbon-country"><span>🇲🇭</span> MARSHALL ISLANDS</span><span class="ribbon-country"><span>🇫🇲</span> MICRONESIA</span><span class="ribbon-country"><span>🇳🇷</span> NAURU</span><span class="ribbon-country"><span>🇵🇼</span> PALAU</span><span class="ribbon-country"><span>🇵🇬</span> PAPUA NEW GUINEA</span><span class="ribbon-country"><span>🇼🇸</span> SAMOA</span><span class="ribbon-country"><span>🇸🇧</span> SOLOMON ISLANDS</span><span class="ribbon-country"><span>🇹🇴</span> TONGA</span><span class="ribbon-country"><span>🇹🇻</span> TUVALU</span><span class="ribbon-country"><span>🇻🇺</span> VANUATU</span><span class="ribbon-label">GLOBAL REACH</span></div><div class="ribbon-content" aria-hidden="true"><span class="ribbon-label">ENGLISH</span><span class="ribbon-country"><span>🇺🇸</span> UNITED STATES</span><span class="ribbon-country"><span>🇬🇧</span> UNITED KINGDOM</span><span class="ribbon-country"><span>🇨🇦</span> CANADA</span><span class="ribbon-country"><span>🇮🇪</span> IRELAND</span><span class="ribbon-country"><span>🇦🇺</span> AUSTRALIA</span><span class="ribbon-country"><span>🇳🇿</span> NEW ZEALAND</span><span class="ribbon-country"><span>🇲🇹</span> MALTA</span><span class="ribbon-country"><span>🇧🇸</span> BAHAMAS</span><span class="ribbon-country"><span>🇧🇧</span> BARBADOS</span><span class="ribbon-country"><span>🇧🇿</span> BELIZE</span><span class="ribbon-country"><span>🇯🇲</span> JAMAICA</span><span class="ribbon-country"><span>🇬🇾</span> GUYANA</span><span class="ribbon-country"><span>🇹🇹</span> TRINIDAD AND TOBAGO</span><span class="ribbon-country"><span>🇦🇬</span> ANTIGUA AND BARBUDA</span><span class="ribbon-country"><span>🇩🇲</span> DOMINICA</span><span class="ribbon-country"><span>🇬🇩</span> GRENADA</span><span class="ribbon-country"><span>🇰🇳</span> SAINT KITTS AND NEVIS</span><span class="ribbon-country"><span>🇱🇨</span> SAINT LUCIA</span><span class="ribbon-country"><span>🇻🇨</span> SAINT VINCENT AND THE GRENADINES</span><span class="ribbon-country"><span>🇧🇼</span> BOTSWANA</span><span class="ribbon-country"><span>🇨🇲</span> CAMEROON</span><span class="ribbon-country"><span>🇸🇿</span> ESWATINI</span><span class="ribbon-country"><span>🇬🇲</span> GAMBIA</span><span class="ribbon-country"><span>🇬🇭</span> GHANA</span><span class="ribbon-country"><span>🇰🇪</span> KENYA</span><span class="ribbon-country"><span>🇱🇸</span> LESOTHO</span><span class="ribbon-country"><span>🇱🇷</span> LIBERIA</span><span class="ribbon-country"><span>🇲🇼</span> MALAWI</span><span class="ribbon-country"><span>🇲🇺</span> MAURITIUS</span><span class="ribbon-country"><span>🇳🇦</span> NAMIBIA</span><span class="ribbon-country"><span>🇳🇬</span> NIGERIA</span><span class="ribbon-country"><span>🇷🇼</span> RWANDA</span><span class="ribbon-country"><span>🇸🇨</span> SEYCHELLES</span><span class="ribbon-country"><span>🇸🇱</span> SIERRA LEONE</span><span class="ribbon-country"><span>🇿🇦</span> SOUTH AFRICA</span><span class="ribbon-country"><span>🇸🇸</span> SOUTH SUDAN</span><span class="ribbon-country"><span>🇸🇩</span> SUDAN</span><span class="ribbon-country"><span>🇹🇿</span> TANZANIA</span><span class="ribbon-country"><span>🇺🇬</span> UGANDA</span><span class="ribbon-country"><span>🇿🇲</span> ZAMBIA</span><span class="ribbon-country"><span>🇿🇼</span> ZIMBABWE</span><span class="ribbon-country"><span>🇮🇳</span> INDIA</span><span class="ribbon-country"><span>🇵🇰</span> PAKISTAN</span><span class="ribbon-country"><span>🇵🇭</span> PHILIPPINES</span><span class="ribbon-country"><span>🇸🇬</span> SINGAPORE</span><span class="ribbon-country"><span>🇫🇯</span> FIJI</span><span class="ribbon-country"><span>🇰🇮</span> KIRIBATI</span><span class="ribbon-country"><span>🇲🇭</span> MARSHALL ISLANDS</span><span class="ribbon-country"><span>🇫🇲</span> MICRONESIA</span><span class="ribbon-country"><span>🇳🇷</span> NAURU</span><span class="ribbon-country"><span>🇵🇼</span> PALAU</span><span class="ribbon-country"><span>🇵🇬</span> PAPUA NEW GUINEA</span><span class="ribbon-country"><span>🇼🇸</span> SAMOA</span><span class="ribbon-country"><span>🇸🇧</span> SOLOMON ISLANDS</span><span class="ribbon-country"><span>🇹🇴</span> TONGA</span><span class="ribbon-country"><span>🇹🇻</span> TUVALU</span><span class="ribbon-country"><span>🇻🇺</span> VANUATU</span><span class="ribbon-label">GLOBAL REACH</span></div></div>
+        </div>
+      </div>
+      <div class="language-ribbon es" aria-label="Spanish language markets">
+        <div class="ribbon-track"><div class="ribbon-content"><span class="ribbon-country"><span>🇲🇽</span> MÉXICO</span><span class="ribbon-country"><span>🇬🇹</span> GUATEMALA</span><span class="ribbon-country"><span>🇭🇳</span> HONDURAS</span><span class="ribbon-country"><span>🇸🇻</span> EL SALVADOR</span><span class="ribbon-country"><span>🇳🇮</span> NICARAGUA</span><span class="ribbon-country"><span>🇨🇷</span> COSTA RICA</span><span class="ribbon-country"><span>🇵🇦</span> PANAMÁ</span><span class="ribbon-country"><span>🇨🇺</span> CUBA</span><span class="ribbon-country"><span>🇩🇴</span> REPÚBLICA DOMINICANA</span><span class="ribbon-country"><span>🇨🇴</span> COLOMBIA</span><span class="ribbon-country"><span>🇻🇪</span> VENEZUELA</span><span class="ribbon-country"><span>🇪🇨</span> ECUADOR</span><span class="ribbon-country"><span>🇵🇪</span> PERÚ</span><span class="ribbon-country"><span>🇧🇴</span> BOLIVIA</span><span class="ribbon-country"><span>🇵🇾</span> PARAGUAY</span><span class="ribbon-country"><span>🇨🇱</span> CHILE</span><span class="ribbon-country"><span>🇦🇷</span> ARGENTINA</span><span class="ribbon-country"><span>🇺🇾</span> URUGUAY</span><span class="ribbon-country"><span>🇧🇷</span> BRASIL</span></div><div class="ribbon-content" aria-hidden="true"><span class="ribbon-country"><span>🇲🇽</span> MÉXICO</span><span class="ribbon-country"><span>🇬🇹</span> GUATEMALA</span><span class="ribbon-country"><span>🇭🇳</span> HONDURAS</span><span class="ribbon-country"><span>🇸🇻</span> EL SALVADOR</span><span class="ribbon-country"><span>🇳🇮</span> NICARAGUA</span><span class="ribbon-country"><span>🇨🇷</span> COSTA RICA</span><span class="ribbon-country"><span>🇵🇦</span> PANAMÁ</span><span class="ribbon-country"><span>🇨🇺</span> CUBA</span><span class="ribbon-country"><span>🇩🇴</span> REPÚBLICA DOMINICANA</span><span class="ribbon-country"><span>🇨🇴</span> COLOMBIA</span><span class="ribbon-country"><span>🇻🇪</span> VENEZUELA</span><span class="ribbon-country"><span>🇪🇨</span> ECUADOR</span><span class="ribbon-country"><span>🇵🇪</span> PERÚ</span><span class="ribbon-country"><span>🇧🇴</span> BOLIVIA</span><span class="ribbon-country"><span>🇵🇾</span> PARAGUAY</span><span class="ribbon-country"><span>🇨🇱</span> CHILE</span><span class="ribbon-country"><span>🇦🇷</span> ARGENTINA</span><span class="ribbon-country"><span>🇺🇾</span> URUGUAY</span><span class="ribbon-country"><span>🇧🇷</span> BRASIL</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Inline SVG Brand Logo -->
+      <a href="#hero" class="flex items-center group focus:outline-none" aria-label="SAGYON iGaming Group Home">
+        <svg class="h-10 w-auto transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 265 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g fill="#e2e8f0">
+            <path d="M32 6L55 19.2V31.5L47.5 27.2V23.4L32 14.5L16.5 23.4V28.2L35.8 39.3L28.3 43.6L9 32.5V19.2L32 6Z" />
+            <path d="M32 58L9 44.8V32.5L16.5 36.8V40.6L32 49.5L47.5 40.6V35.8L28.2 24.7L35.7 20.4L55 31.5V44.8L32 58Z" />
+          </g>
+          <line x1="72" y1="9" x2="72" y2="55" stroke="#e2e8f0" stroke-opacity="0.55" stroke-width="1.2" />
+          <text x="90" y="34" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-weight="300" font-size="29" letter-spacing="0.22em">SAGYON</text>
+          <text x="91" y="51" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="10.2" letter-spacing="0.30em">iGAMING GROUP</text>
+        </svg>
+      </a>
+
+      <!-- Desktop Navigation: concise group-level menu -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-normal text-silverMuted whitespace-nowrap" aria-label="Primary navigation">
+        <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">Group</a>
+        <a href="#ecosystem" class="hover:text-white transition-colors" data-i18n="nav_ecosystem">Businesses</a>
+        <a href="#territories" class="hover:text-white transition-colors" data-i18n="nav_territories">Markets</a>
+        <a href="#doctrine" class="hover:text-white transition-colors" data-i18n="nav_doctrine">Strategy</a>
+        <a href="#contact" class="px-4 py-2 rounded-full border border-gold/40 text-gold hover:bg-gold/10 transition-colors" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- EN | ES Toggle & Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <div class="flex items-center bg-[#0d1118] border border-white/10 rounded-full p-1" role="group" aria-label="Language switcher">
+          <button id="btn-en" type="button" aria-pressed="true" onclick="setLanguage('en')" class="px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 bg-platinum text-obsidian">
+            EN
+          </button>
+          <button id="btn-es" type="button" aria-pressed="false" onclick="setLanguage('es')" class="px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 text-silverMuted hover:text-white">
+            ES
+          </button>
+        </div>
+
+        <button type="button" onclick="toggleMobileMenu()" class="xl:hidden p-2 rounded-lg text-silverMuted hover:text-white hover:bg-white/5 focus:outline-none" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer: mirrors the concise desktop navigation -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-[#0d1118]/95 backdrop-blur-lg border-b border-white/10 px-6 py-5 space-y-3">
+      <a href="#about" onclick="toggleMobileMenu()" class="block text-sm text-platinum hover:text-gold py-1.5" data-i18n="nav_about">Group</a>
+      <a href="#ecosystem" onclick="toggleMobileMenu()" class="block text-sm text-platinum hover:text-gold py-1.5" data-i18n="nav_ecosystem">Businesses</a>
+      <a href="#territories" onclick="toggleMobileMenu()" class="block text-sm text-platinum hover:text-gold py-1.5" data-i18n="nav_territories">Markets</a>
+      <a href="#doctrine" onclick="toggleMobileMenu()" class="block text-sm text-platinum hover:text-gold py-1.5" data-i18n="nav_doctrine">Strategy</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block text-sm text-gold hover:text-white py-1.5" data-i18n="nav_contact">Contact</a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-36 pb-16 px-4 sm:px-6 lg:px-8 ambient-hero">
+      <div class="max-w-5xl mx-auto text-center">
+        <!-- Hero Inline SVG Emblem -->
+        <div class="flex justify-center mb-8 reveal visible">
+          <svg class="h-16 sm:h-20 w-auto" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g fill="#e2e8f0">
+              <path d="M32 4L57 18.4V31.5L49 26.8V23L32 13.2L15 23V28.2L36.2 40.4L28.2 45L7 32.8V18.4L32 4Z" />
+              <path d="M32 60L7 45.6V32.5L15 37.2V41L32 50.8L49 41V35.8L27.8 23.6L35.8 19L57 31.2V45.6L32 60Z" />
+            </g>
+            <circle cx="32" cy="32" r="2.2" fill="#c5a059" />
+          </svg>
+        </div>
+
+        <!-- Tagline Badge -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/10 mb-7 reveal visible">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          <span class="font-display text-[11px] sm:text-xs uppercase tracking-[0.28em] text-gold" data-i18n="hero_tagline">
+            Intelligence moves quietly.
+          </span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-light text-platinum-grad tracking-tight leading-[1.12] mb-6 reveal visible" data-i18n="hero_title">
+          Building the next generation of iGaming businesses.
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="max-w-2xl mx-auto text-base sm:text-lg text-silverMuted font-light leading-relaxed mb-10 reveal visible" data-i18n="hero_subtitle">
+          An independent holding group creating, scaling, and connecting specialized brands across Europe, Asia, the United States, and Canada.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal visible">
+          <a href="#ecosystem" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-platinum text-obsidian text-sm font-medium tracking-wide hover:bg-white transition-all shadow-[0_0_24px_rgba(226,232,240,0.12)]" data-i18n="hero_cta_primary">
+            Explore Our Ecosystem
+          </a>
+          <a href="#contact" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-transparent border border-white/15 text-platinum text-sm font-normal tracking-wide hover:border-gold/60 hover:text-white transition-all" data-i18n="hero_cta_secondary">
+            Corporate Inquiries
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SAGYON (HOUSE OF BRANDS) -->
+    <section id="about" class="py-20 sm:py-28 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start reveal">
+          <div class="lg:col-span-5">
+            <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="about_label">About SAGYON</span>
+            <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight leading-tight" data-i18n="about_title">
+              A House of Brands built on strategic intelligence.
+            </h2>
+            <div class="w-16 h-[1px] bg-gradient-to-r from-gold to-transparent mt-6"></div>
+            <p class="mt-6 font-serif italic text-lg text-slate-300/90 leading-relaxed" data-i18n="about_quote">
+              “Derived from sagacity — foresight, sharp judgment, and quiet precision.”
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <p class="text-slate-300 font-light text-base sm:text-lg leading-relaxed" data-i18n="about_p1">
+              SAGYON iGaming Group is an independent business group dedicated to creating, developing, and connecting specialized companies across the global iGaming ecosystem. Operating under a disciplined House of Brands model, each venture maintains its own identity, market positioning, and operational autonomy.
+            </p>
+            <p class="text-silverMuted font-light text-sm sm:text-base leading-relaxed" data-i18n="about_p2">
+              Rather than chasing short-term visibility, we build durable assets across paid acquisition, organic media, gaming technology, and future licensed operations.
+            </p>
+
+            <!-- Mission / Vision / Philosophy Trio -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+              <div class="glass-card rounded-2xl p-5">
+                <div class="text-[11px] font-mono uppercase tracking-widest text-gold mb-2" data-i18n="mission_label">Mission</div>
+                <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed" data-i18n="mission_text">
+                  Develop independent, high-precision businesses that answer the evolving needs of regulated iGaming markets.
+                </p>
+              </div>
+              <div class="glass-card rounded-2xl p-5">
+                <div class="text-[11px] font-mono uppercase tracking-widest text-cyanIce mb-2" data-i18n="vision_label">Vision</div>
+                <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed" data-i18n="vision_text">
+                  Establish an internationally respected holding group recognized for strategic foresight and sustainable growth.
+                </p>
+              </div>
+              <div class="glass-card rounded-2xl p-5">
+                <div class="text-[11px] font-mono uppercase tracking-widest text-platinum mb-2" data-i18n="phil_card_label">Philosophy</div>
+                <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed" data-i18n="phil_card_text">
+                  Think strategically. Build independently. Grow intelligently without unnecessary noise.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR ECOSYSTEM (4 INDEPENDENT VERTICALS WITH iGAMING ICONS) -->
+    <section id="ecosystem" class="py-20 sm:py-28 bg-[#0d1118]/45 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="eco_label">Our Ecosystem</span>
+            <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="eco_title">
+              Four specialized business verticals.
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-silverMuted max-w-sm md:text-right font-light border-l md:border-l-0 md:border-r border-gold/40 pl-4 md:pl-0 md:pr-4" data-i18n="eco_note">
+            Each vertical operates under an independent brand name and identity within SAGYON's House of Brands architecture.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 reveal">
+          <!-- 01: Paid Media Agency (Target / Radar Icon) -->
+          <div class="glass-card rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+            <svg class="absolute -bottom-8 -right-8 w-36 h-36 text-platinum/[0.025] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" />
+            </svg>
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs font-mono tracking-widest text-silverMuted">01</span>
+                <span class="px-3 py-1 rounded-full text-[11px] uppercase tracking-wider bg-white/[0.05] border border-white/10 text-platinum" data-i18n="v1_badge">B2B Agency</span>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center mb-5 text-platinum">
+                <!-- Precision Radar / Signal Target SVG -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <circle cx="12" cy="12" r="5" stroke-dasharray="3 2" />
+                  <line x1="12" y1="2" x2="12" y2="5" />
+                  <line x1="12" y1="19" x2="12" y2="22" />
+                  <line x1="2" y1="12" x2="5" y2="12" />
+                  <line x1="19" y1="12" x2="22" y2="12" />
+                  <circle cx="12" cy="12" r="1.6" fill="#c5a059" stroke="none" />
+                </svg>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium text-white mb-3" data-i18n="v1_title">Paid Media Agency</h3>
+              <p class="text-silverMuted font-light leading-relaxed text-sm sm:text-base" data-i18n="v1_desc">
+                Dedicated performance acquisition agency managing Meta, Google, and TikTok Ads, ad creatives, landing pages, and conversion analytics for authorized iGaming operators and B2B suppliers.
+              </p>
+            </div>
+            <div class="mt-8 pt-5 border-t border-white/[0.06] flex flex-wrap gap-2">
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">Paid Media</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">Meta &amp; Google Ads</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">CRO &amp; Analytics</span>
+            </div>
+          </div>
+
+          <!-- 02: SEO & Affiliates (Spade / Editorial Growth Icon) -->
+          <div class="glass-card rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+            <svg class="absolute -bottom-8 -right-8 w-36 h-36 text-platinum/[0.025] pointer-events-none" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M50 10 C35 30, 12 42, 12 60 C12 73, 23 80, 35 76 C42 74, 46 69, 48 64 L44 88 L56 88 L52 64 C54 69, 58 74, 65 76 C77 80, 88 73, 88 60 C88 42, 65 30, 50 10 Z" />
+            </svg>
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs font-mono tracking-widest text-silverMuted">02</span>
+                <span class="px-3 py-1 rounded-full text-[11px] uppercase tracking-wider bg-white/[0.05] border border-white/10 text-platinum" data-i18n="v2_badge">B2C / Affiliate</span>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center mb-5 text-platinum">
+                <!-- Spade Card Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path d="M12 3C9 7.5 4.5 10.5 4.5 14.2C4.5 16.8 6.6 18.2 8.7 17.7C10.1 17.3 11 16.4 11.4 15.5L10.3 20.5H13.7L12.6 15.5C13 16.4 13.9 17.3 15.3 17.7C17.4 18.2 19.5 16.8 19.5 14.2C19.5 10.5 15 7.5 12 3Z" />
+                  <circle cx="12" cy="11.5" r="1.2" fill="#38bdf8" stroke="none" />
+                </svg>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium text-white mb-3" data-i18n="v2_title">SEO &amp; Affiliate Media</h3>
+              <p class="text-silverMuted font-light leading-relaxed text-sm sm:text-base" data-i18n="v2_desc">
+                Independent editorial portals, bonus comparison engines, slot reviews, and SEO-driven assets that generate high-intent organic traffic for licensed operators.
+              </p>
+            </div>
+            <div class="mt-8 pt-5 border-t border-white/[0.06] flex flex-wrap gap-2">
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">SEO</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v2_tag2">Bonus Comparison</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">CPA &amp; RevShare</span>
+            </div>
+          </div>
+
+          <!-- 03: Game Aggregation (API Nodes / Slot Grid Icon) -->
+          <div class="glass-card rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+            <svg class="absolute -bottom-8 -right-8 w-36 h-36 text-platinum/[0.025] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9">
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <line x1="9" y1="3" x2="9" y2="21" /><line x1="15" y1="3" x2="15" y2="21" />
+              <line x1="3" y1="9" x2="21" y2="9" /><line x1="3" y1="15" x2="21" y2="15" />
+            </svg>
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs font-mono tracking-widest text-silverMuted">03</span>
+                <span class="px-3 py-1 rounded-full text-[11px] uppercase tracking-wider bg-white/[0.05] border border-white/10 text-platinum" data-i18n="v3_badge">B2B Tech</span>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center mb-5 text-platinum">
+                <!-- Interconnected API Nodes SVG -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="2.6" stroke="#38bdf8" />
+                  <circle cx="5" cy="6" r="1.8" /><circle cx="19" cy="6" r="1.8" />
+                  <circle cx="5" cy="18" r="1.8" /><circle cx="19" cy="18" r="1.8" />
+                  <path d="M6.5 7.3L10 10.4M17.5 7.3L14 10.4M6.5 16.7L10 13.6M17.5 16.7L14 13.6" />
+                </svg>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium text-white mb-3" data-i18n="v3_title">Game Aggregation</h3>
+              <p class="text-silverMuted font-light leading-relaxed text-sm sm:text-base" data-i18n="v3_desc">
+                Scalable B2B aggregation platform connecting leading game studios with casino operators via a unified, secure, and low-latency API integration.
+              </p>
+            </div>
+            <div class="mt-8 pt-5 border-t border-white/[0.06] flex flex-wrap gap-2">
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v3_tag1">Game Aggregation</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md">Unified API</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v3_tag3">Expansion Phase</span>
+            </div>
+          </div>
+
+          <!-- 04: iGaming Operations (Faceted Crown / Geometric Dice Icon) -->
+          <div class="glass-card rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+            <svg class="absolute -bottom-8 -right-8 w-36 h-36 text-platinum/[0.025] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9">
+              <rect x="4" y="4" width="16" height="16" rx="3" />
+              <circle cx="9" cy="9" r="1" /><circle cx="15" cy="15" r="1" /><circle cx="12" cy="12" r="1" />
+            </svg>
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs font-mono tracking-widest text-silverMuted">04</span>
+                <span class="px-3 py-1 rounded-full text-[11px] uppercase tracking-wider bg-gold/10 border border-gold/25 text-gold" data-i18n="v4_badge">B2C · Future Expansion</span>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center mb-5 text-platinum">
+                <!-- Faceted Dice & Crown SVG -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <rect x="3.5" y="6.5" width="17" height="14" rx="3" />
+                  <path d="M7.5 6.5L9.5 3.2L12 5.2L14.5 3.2L16.5 6.5" stroke="#c5a059" stroke-linejoin="round" />
+                  <circle cx="8.5" cy="11.5" r="1" fill="currentColor" stroke="none" />
+                  <circle cx="15.5" cy="11.5" r="1" fill="currentColor" stroke="none" />
+                  <circle cx="12" cy="14" r="1" fill="#c5a059" stroke="none" />
+                  <circle cx="8.5" cy="16.5" r="1" fill="currentColor" stroke="none" />
+                  <circle cx="15.5" cy="16.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium text-white mb-3" data-i18n="v4_title">iGaming Operations</h3>
+              <p class="text-silverMuted font-light leading-relaxed text-sm sm:text-base" data-i18n="v4_desc">
+                Long-term development of proprietary online casino and entertainment brands engineered for licensed, regulated markets with strict responsible gaming frameworks.
+              </p>
+            </div>
+            <div class="mt-8 pt-5 border-t border-white/[0.06] flex flex-wrap gap-2">
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v4_tag1">Proprietary Brands</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v4_tag2">Licensed Markets</span>
+              <span class="text-xs text-silverMuted bg-white/[0.03] px-2.5 py-1 rounded-md" data-i18n="v4_tag3">Responsible Gaming</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRATEGIC TERRITORIES (DISCREET INTERACTIVE SVG WORLD MAP) -->
+    <!-- BUSINESS INTELLIGENCE -->
+    <section id="intelligence" class="py-20 sm:py-28 border-t border-white/[0.06] relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl mb-12 reveal">
+          <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="intel_label">Business Intelligence</span>
+          <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="intel_title">Clarity before opportunity. Evidence before action.</h2>
+          <p class="text-silverMuted font-light mt-4 text-sm sm:text-base leading-relaxed" data-i18n="intel_intro">A decision-support discipline combining market research, commercial analytics and risk signals to help evaluate opportunities across the iGaming ecosystem.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 reveal">
+          <article class="glass-card rounded-2xl p-6"><div class="text-gold text-2xl mb-5">⌁</div><div class="text-[11px] font-mono tracking-widest text-silverMuted mb-2">01 / INSIGHTS</div><h3 class="text-lg text-white mb-3" data-i18n="intel1_title">Market & Competitive Intelligence</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="intel1_desc">Market mapping, competitor benchmarking, consumer trends and opportunity screening by jurisdiction.</p></article>
+          <article class="glass-card rounded-2xl p-6"><div class="text-cyanIce text-2xl mb-5">◫</div><div class="text-[11px] font-mono tracking-widest text-silverMuted mb-2">02 / PERFORMANCE</div><h3 class="text-lg text-white mb-3" data-i18n="intel2_title">Commercial Performance Analytics</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="intel2_desc">Frameworks for acquisition, conversion, cohort quality, retention, LTV, CAC and unit economics.</p></article>
+          <article class="glass-card rounded-2xl p-6"><div class="text-platinum text-2xl mb-5">◎</div><div class="text-[11px] font-mono tracking-widest text-silverMuted mb-2">03 / RISK</div><h3 class="text-lg text-white mb-3" data-i18n="intel3_title">Risk & Regulatory Monitoring</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="intel3_desc">Structured monitoring of regulatory changes, operational exposure, fraud patterns and market-entry constraints.</p></article>
+          <article class="glass-card rounded-2xl p-6"><div class="text-gold text-2xl mb-5">⌘</div><div class="text-[11px] font-mono tracking-widest text-silverMuted mb-2">04 / STRATEGY</div><h3 class="text-lg text-white mb-3" data-i18n="intel4_title">Strategic Decision Support</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="intel4_desc">Decision briefs, scenario analysis and opportunity assessments to support disciplined growth choices.</p></article>
+        </div>
+        <p class="mt-6 text-[11px] text-slate-500 leading-relaxed" data-i18n="intel_note">Analytical capabilities and frameworks are presented as areas of focus; specific tools, datasets and services depend on project scope and availability.</p>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY, DATA & PAYMENTS -->
+    <section id="technology" class="py-20 sm:py-28 bg-[#0d1118]/45 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-3xl"><span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="tech_label">Technology & Infrastructure</span><h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="tech_title">Connected systems. Responsible architecture.</h2></div>
+          <p class="text-sm text-silverMuted max-w-md leading-relaxed" data-i18n="tech_intro">Technology themes spanning platform connectivity, data foundations, payment ecosystems and operational automation.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 reveal">
+          <article class="glass-card rounded-2xl p-7"><div class="flex items-center gap-4 mb-4"><div class="w-11 h-11 rounded-xl border border-gold/20 bg-gold/5 flex items-center justify-center text-gold text-xl">⌘</div><h3 class="text-xl text-white" data-i18n="tech1_title">Platform & API Connectivity</h3></div><p class="text-sm text-silverMuted leading-relaxed" data-i18n="tech1_desc">Integration architecture, game aggregation concepts, provider connectivity, documentation and service reliability considerations.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="flex items-center gap-4 mb-4"><div class="w-11 h-11 rounded-xl border border-cyanIce/20 bg-cyanIce/5 flex items-center justify-center text-cyanIce text-xl">◈</div><h3 class="text-xl text-white" data-i18n="tech2_title">Payments & Financial Operations</h3></div><p class="text-sm text-silverMuted leading-relaxed" data-i18n="tech2_desc">Payment-method landscape analysis, reconciliation workflows, transaction monitoring and fraud-prevention considerations.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="flex items-center gap-4 mb-4"><div class="w-11 h-11 rounded-xl border border-white/10 bg-white/[0.04] flex items-center justify-center text-platinum text-xl">▦</div><h3 class="text-xl text-white" data-i18n="tech3_title">Data Architecture & Reporting</h3></div><p class="text-sm text-silverMuted leading-relaxed" data-i18n="tech3_desc">Measurement plans, data quality, reporting layers and dashboard requirements designed around clear business questions.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="flex items-center gap-4 mb-4"><div class="w-11 h-11 rounded-xl border border-gold/20 bg-gold/5 flex items-center justify-center text-gold text-xl">⟳</div><h3 class="text-xl text-white" data-i18n="tech4_title">Automation & Operational Tools</h3></div><p class="text-sm text-silverMuted leading-relaxed" data-i18n="tech4_desc">Workflow automation, monitoring concepts and internal tools that improve consistency, visibility and execution.</p></article>
+        </div>
+        <p class="mt-6 text-[11px] text-slate-500 leading-relaxed" data-i18n="tech_note">No payment, platform, game-provider or technology partnership is implied unless separately identified and verified.</p>
+      </div>
+    </section>
+
+    <!-- STRATEGIC DEVELOPMENT & INSIGHTS -->
+    <section id="development" class="py-20 sm:py-28 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal"><span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="dev_label">Strategic Development</span><h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="dev_title">From informed thinking to durable ventures.</h2><p class="text-silverMuted font-light mt-4 text-sm sm:text-base leading-relaxed" data-i18n="dev_intro">A structured approach to evaluating ideas, building partnerships and developing independent business assets.</p></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+          <article class="glass-card rounded-2xl p-7"><div class="text-xs font-mono text-gold tracking-widest mb-5">01 / BUILD</div><h3 class="text-xl text-white mb-3" data-i18n="dev1_title">Venture & Business Design</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="dev1_desc">Business-model design, feasibility assessment, positioning and phased development roadmaps for new initiatives.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="text-xs font-mono text-gold tracking-widest mb-5">02 / CONNECT</div><h3 class="text-xl text-white mb-3" data-i18n="dev2_title">Partnerships & Corporate Development</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="dev2_desc">Exploration of strategic relationships with operators, technology providers, studios, media partners and specialist suppliers.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="text-xs font-mono text-gold tracking-widest mb-5">03 / LEARN</div><h3 class="text-xl text-white mb-3" data-i18n="dev3_title">Research & Perspectives</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="dev3_desc">A future editorial space for market observations, sector explainers and strategic perspectives backed by sources.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="territories" class="py-20 sm:py-28 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="markets_label">Strategic Territories</span>
+            <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="markets_title">
+              Europe, Asia, United States &amp; Canada.
+            </h2>
+            <p class="text-silverMuted font-light mt-4 text-sm sm:text-base leading-relaxed" data-i18n="markets_desc">
+              Our strategic market interests span Europe, Asia, the United States, and Canada. Any activity is assessed market by market and undertaken only where legally permitted and appropriately authorized.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2.5 text-[11px] font-mono uppercase tracking-widest text-platinum border border-white/10 rounded-full px-4 py-2 bg-[#0d1118]/80 self-start lg:self-auto">
+            <span class="w-2 h-2 rounded-full bg-cyanIce shadow-[0_0_10px_#38bdf8]"></span>
+            <span data-i18n="map_legend">Illustrative market references · hover for details</span>
+          </div>
+        </div>
+
+        <!-- Interactive SVG World Map Container -->
+        <div class="glass-card rounded-3xl p-4 sm:p-8 mb-10 reveal relative overflow-hidden">
+          <!-- Floating Discreet Tooltip -->
+          <div id="map-tooltip" class="pointer-events-none opacity-0 fixed z-50 px-3.5 py-2 rounded-lg bg-[#0d1118]/95 border border-gold/40 shadow-2xl backdrop-blur-md">
+            <div id="tooltip-city" class="text-xs font-medium text-white tracking-wide"></div>
+            <div id="tooltip-region" class="text-[10px] font-mono uppercase tracking-widest text-gold mt-0.5"></div>
+          </div>
+
+          <svg id="world-map-svg" viewBox="0 0 1000 470" class="w-full h-auto max-h-[450px] mx-auto select-none" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SAGYON Strategic Territories World Map">
+            <!-- Subtle Lat/Long Grid Lines -->
+            <g stroke="rgba(226,232,240,0.04)" stroke-width="0.75">
+              <line x1="0" y1="115" x2="1000" y2="115" />
+              <line x1="0" y1="235" x2="1000" y2="235" stroke-dasharray="4 6" />
+              <line x1="0" y1="355" x2="1000" y2="355" />
+              <line x1="200" y1="0" x2="200" y2="470" />
+              <line x1="400" y1="0" x2="400" y2="470" />
+              <line x1="600" y1="0" x2="600" y2="470" />
+              <line x1="800" y1="0" x2="800" y2="470" />
+            </g>
+
+            <!-- Minimalist Landmass Silhouettes -->
+            <g fill="#121822" stroke="#242e3e" stroke-width="0.9">
+              <!-- North America -->
+              <path d="M88,80 L175,52 L270,68 L302,112 L272,150 L248,178 L214,194 L198,220 L170,214 L145,178 L115,148 L82,120 Z" />
+              <!-- Greenland -->
+              <path d="M318,36 L372,30 L388,68 L348,88 L324,66 Z" />
+              <!-- Central & South America (Latam) -->
+              <path d="M198,220 L232,232 L288,236 L338,278 L328,334 L288,396 L262,430 L244,406 L246,336 L218,278 L195,238 Z" />
+              <!-- Europe -->
+              <path d="M446,78 L518,70 L568,90 L574,136 L542,155 L490,158 L454,145 L440,116 Z" />
+              <!-- UK & Ireland -->
+              <path d="M428,96 L442,92 L444,112 L430,114 Z" />
+              <!-- Africa -->
+              <path d="M448,170 L538,170 L584,218 L572,290 L530,372 L494,376 L472,312 L442,250 L434,202 Z" />
+              <!-- Asia -->
+              <path d="M568,70 L728,58 L860,86 L890,148 L828,198 L778,242 L718,248 L666,226 L615,208 L568,168 L566,118 Z" />
+              <!-- Japan / Philippines / SEA -->
+              <path d="M846,144 L858,140 L862,164 L848,168 Z" />
+              <path d="M770,256 L822,260 L824,274 L772,272 Z" />
+              <!-- Australia -->
+              <path d="M776,308 L868,304 L890,352 L858,386 L788,382 L770,346 Z" />
+            </g>
+
+            <!-- Dynamic Arcs & Nodes rendered by JavaScript -->
+            <g id="map-arcs"></g>
+            <g id="map-nodes"></g>
+          </svg>
+        </div>
+
+        <!-- Territory Cards Grid (Dynamically rendered for EN / ES) -->
+        <div id="markets-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal"></div>
+        <p class="mt-6 max-w-4xl text-[11px] leading-relaxed text-slate-500" data-i18n="territory_note">Market references are strategic areas of interest, not a representation of offices, active operations, licenses or regulatory approvals. Availability and permitted activities vary by jurisdiction.</p>
+      </div>
+    </section>
+
+    <!-- GOVERNANCE & RESPONSIBLE OPERATIONS -->
+    <section id="principles" class="py-20 sm:py-24 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 reveal">
+          <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="principles_label">Operating Principles</span>
+          <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="principles_title">Ambition, supported by discipline.</h2>
+          <p class="text-silverMuted font-light mt-4 text-sm sm:text-base leading-relaxed" data-i18n="principles_intro">In iGaming, sustainable growth depends on trust, clear accountability and respect for local rules—not shortcuts.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+          <article class="glass-card rounded-2xl p-7"><div class="text-gold mb-4"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div><h3 class="text-lg text-white mb-2" data-i18n="principle1_title">Regulatory responsibility</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="principle1_desc">Jurisdiction-by-jurisdiction review, appropriate licensing checks and marketing practices aligned with applicable rules.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="text-cyanIce mb-4"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v18M5 7h14M7 7l-4 7h8L7 7Zm10 0-4 7h8l-4-7Z"/><path d="M4 20h16"/></svg></div><h3 class="text-lg text-white mb-2" data-i18n="principle2_title">Responsible gaming</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="principle2_desc">Player protection, transparent information, age controls and responsible-gambling safeguards wherever relevant.</p></article>
+          <article class="glass-card rounded-2xl p-7"><div class="text-platinum mb-4"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></div><h3 class="text-lg text-white mb-2" data-i18n="principle3_title">Transparent partnerships</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="principle3_desc">Clear commercial relationships, honest disclosures and measurable standards across our partner ecosystem.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOVERNANCE & TRUST -->
+    <section id="governance" class="py-20 sm:py-24 border-t border-white/[0.06]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10 reveal"><span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="gov_label">Governance & Trust</span><h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="gov_title">Strong foundations for responsible growth.</h2><p class="text-silverMuted font-light mt-4 text-sm sm:text-base leading-relaxed" data-i18n="gov_intro">A governance mindset built around accountability, information security and risk-aware decision-making.</p></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+          <article class="glass-card rounded-2xl p-7"><h3 class="text-lg text-white mb-3" data-i18n="gov1_title">Corporate Governance</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="gov1_desc">Defined responsibilities, documented decisions, proportionate controls and clear separation between group-level oversight and venture operations.</p></article>
+          <article class="glass-card rounded-2xl p-7"><h3 class="text-lg text-white mb-3" data-i18n="gov2_title">Data Protection & Security</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="gov2_desc">Privacy-conscious data handling, access controls, security-by-design principles and respect for applicable data-protection requirements.</p></article>
+          <article class="glass-card rounded-2xl p-7"><h3 class="text-lg text-white mb-3" data-i18n="gov3_title">Integrity & Financial Crime Controls</h3><p class="text-sm text-silverMuted leading-relaxed" data-i18n="gov3_desc">Where applicable, risk-based AML/KYC, sanctions screening, fraud prevention and escalation processes aligned with local obligations.</p></article>
+        </div>
+        <p class="mt-6 text-[11px] text-slate-500 leading-relaxed" data-i18n="gov_note">These principles describe the intended governance approach and do not certify a particular control, audit, registration or compliance status.</p>
+      </div>
+    </section>
+
+    <!-- STRATEGIC DOCTRINE & RIDDLES -->
+    <section id="doctrine" class="py-20 sm:py-28 bg-[#0d1118]/55 border-t border-b border-white/[0.06] relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/[0.03] border border-gold/30 text-gold mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M4 17h16l1-9-5 3.5L12 4.5l-4 7L3 8l1 9z" />
+              <path d="M5 20h14" />
+            </svg>
+          </div>
+          <div class="text-xs font-mono uppercase tracking-[0.28em] text-gold" data-i18n="doctrine_label">Strategic Principles</div>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-light text-white mt-3 tracking-tight" data-i18n="doctrine_title">
+            Strategic Doctrine &amp; Riddles
+          </h2>
+          <p class="text-silverMuted font-light mt-4 text-sm sm:text-base" data-i18n="doctrine_subtitle">
+            Foresight, silence, patience, and calculated execution across competitive markets.
+          </p>
+        </div>
+
+        <!-- Strategic Aphorisms Carousel -->
+        <div class="glass-card rounded-3xl p-8 sm:p-12 max-w-4xl mx-auto mb-16 text-center reveal">
+          <div class="text-[11px] font-mono uppercase tracking-[0.28em] text-slate-500 mb-6" data-i18n="aphorism_header">Aphorism on Strategy</div>
+          <div class="prince-track" aria-hidden="true">
+            <svg class="prince-walk" width="70" height="76" viewBox="-20 -42 46 50" fill="none"><g id="aphorism-prince"></g></svg>
+          </div>
+          <blockquote id="aphorism-quote" class="aphorism-fade font-serif italic text-xl sm:text-2xl lg:text-3xl text-slate-100 leading-relaxed mb-5">
+            “Everyone sees what you appear to be, few experience what you really are.”
+          </blockquote>
+          <div id="aphorism-author" class="aphorism-fade font-display text-xs sm:text-sm tracking-[0.22em] text-gold uppercase mb-8">
+            — SAGYON Principle"flex items-center justify-center gap-3">
+            <button type="button" onclick="selectAphorism(0)" id="aph-dot-0" class="w-9 h-1 rounded-full bg-gold transition-all duration-300" aria-label="Quote 1"></button>
+            <button type="button" onclick="selectAphorism(1)" id="aph-dot-1" class="w-9 h-1 rounded-full bg-white/15 hover:bg-white/30 transition-all duration-300" aria-label="Quote 2"></button>
+            <button type="button" onclick="selectAphorism(2)" id="aph-dot-2" class="w-9 h-1 rounded-full bg-white/15 hover:bg-white/30 transition-all duration-300" aria-label="Quote 3"></button>
+            <button type="button" onclick="selectAphorism(3)" id="aph-dot-3" class="w-9 h-1 rounded-full bg-white/15 hover:bg-white/30 transition-all duration-300" aria-label="Quote 4"></button>
+          </div>
+        </div>
+
+        <!-- 3 Interactive Strategic Riddles -->
+        <div class="reveal">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-[0.25em] text-silverMuted" data-i18n="riddles_label">Exercises in Foresight</span>
+              <h3 class="text-2xl sm:text-3xl font-light text-white mt-1.5 tracking-tight" data-i18n="riddles_title">Strategic Riddles</h3>
+            </div>
+            <p class="text-[11px] font-mono uppercase tracking-widest text-slate-500" data-i18n="riddles_hint">Click any card to reveal or hide the answer</p>
+          </div>
+
+          <div id="riddles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORPORATE INQUIRIES / CONTACT -->
+    <section id="contact" class="py-20 sm:py-28">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 lg:p-14">
+          <div class="text-center mb-10">
+            <span class="text-xs font-mono uppercase tracking-[0.26em] text-gold" data-i18n="contact_label">Corporate Inquiries</span>
+            <h2 class="text-3xl sm:text-4xl font-light text-white mt-3 tracking-tight" data-i18n="contact_title">
+              Connect with SAGYON Group
+            </h2>
+            <p class="text-silverMuted font-light mt-3 text-sm sm:text-base max-w-xl mx-auto" data-i18n="contact_subtitle">
+              For strategic partnerships, B2B collaborations, media opportunities, or private inquiries.
+            </p>
+          </div>
+
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="name" class="block text-xs font-mono uppercase tracking-wider text-silverMuted mb-2" data-i18n="form_name">Full Name</label>
+                <input type="text" id="name" required placeholder="Alex Morgan" class="w-full px-4 py-3 rounded-xl bg-[#07090e]/85 border border-white/10 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-gold/60 transition-colors" />
+              </div>
+              <div>
+                <label for="email" class="block text-xs font-mono uppercase tracking-wider text-silverMuted mb-2" data-i18n="form_email">Corporate Email</label>
+                <input type="email" id="email" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-xl bg-[#07090e]/85 border border-white/10 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-gold/60 transition-colors" />
+              </div>
+            </div>
+
+            <div>
+              <label for="interest" class="block text-xs font-mono uppercase tracking-wider text-silverMuted mb-2" data-i18n="form_interest">Area of Interest</label>
+              <select id="interest" class="w-full px-4 py-3 rounded-xl bg-[#07090e]/85 border border-white/10 text-white text-sm focus:outline-none focus:border-gold/60 transition-colors">
+                <option value="partnerships" data-i18n="opt_partnerships">Strategic Partnerships</option>
+                <option value="paid-media" data-i18n="opt_paid_media">Paid Media Agency (B2B)</option>
+                <option value="affiliates" data-i18n="opt_affiliates">SEO &amp; Affiliate Media</option>
+                <option value="aggregation" data-i18n="opt_aggregation">Game Aggregation (B2B Tech)</option>
+                <option value="intelligence" data-i18n="opt_intelligence">Business Intelligence & Analytics</option>
+                <option value="technology" data-i18n="opt_technology">Technology & Infrastructure</option>
+                <option value="payments" data-i18n="opt_payments">Payments & Financial Operations</option>
+                <option value="governance" data-i18n="opt_governance">Governance & Compliance</option>
+                <option value="other" data-i18n="opt_other">General Corporate Inquiry</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-mono uppercase tracking-wider text-silverMuted mb-2" data-i18n="form_message">Message</label>
+              <textarea id="message" rows="4" required placeholder="Tell us about your project or inquiry..." class="w-full px-4 py-3 rounded-xl bg-[#07090e]/85 border border-white/10 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-gold/60 transition-colors resize-none"></textarea>
+            </div>
+
+            <div class="pt-2">
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-platinum text-obsidian text-sm font-medium tracking-wide hover:bg-white transition-all shadow-[0_0_24px_rgba(226,232,240,0.1)]" data-i18n="form_submit">
+                Send Inquiry
+              </button>
+            </div>
+            <p class="text-[10px] leading-relaxed text-slate-500" data-i18n="form_privacy_note">Please do not include sensitive personal or financial information. A privacy notice and secure form-processing endpoint must be configured before this form is published.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/[0.06] bg-[#05070b] py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+      <!-- Footer Inline SVG Logo -->
+      <svg class="h-10 w-auto mb-5" viewBox="0 0 265 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SAGYON iGaming Group">
+        <g fill="#e2e8f0">
+          <path d="M32 6L55 19.2V31.5L47.5 27.2V23.4L32 14.5L16.5 23.4V28.2L35.8 39.3L28.3 43.6L9 32.5V19.2L32 6Z" />
+          <path d="M32 58L9 44.8V32.5L16.5 36.8V40.6L32 49.5L47.5 40.6V35.8L28.2 24.7L35.7 20.4L55 31.5V44.8L32 58Z" />
+        </g>
+        <line x1="72" y1="9" x2="72" y2="55" stroke="#e2e8f0" stroke-opacity="0.45" stroke-width="1.2" />
+        <text x="90" y="34" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-weight="300" font-size="29" letter-spacing="0.22em">SAGYON</text>
+        <text x="91" y="51" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="10.2" letter-spacing="0.30em">iGAMING GROUP</text>
+      </svg>
+
+      <p class="font-display text-[11px] uppercase tracking-[0.28em] text-gold mb-4" data-i18n="hero_tagline">
+        Intelligence moves quietly.
+      </p>
+
+      <p class="max-w-2xl text-xs text-slate-500 font-light leading-relaxed mb-4" data-i18n="footer_disclaimer">
+        SAGYON iGaming Group presents a corporate overview of its strategic focus areas and business-development interests. References to services, capabilities, partnerships or future operations do not imply that they are currently active. Regulated activities are undertaken only where legally permitted and appropriately authorized.
+      </p>
+
+      <div class="text-[11px] text-slate-600 font-mono">
+        &copy; <span id="year"></span> SAGYON iGaming Group. <span data-i18n="footer_rights">All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Confirmation Notification (No alert()) -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 opacity-0 translate-y-4 pointer-events-none px-5 py-3.5 rounded-xl bg-[#0d1118] border border-gold/40 text-platinum text-sm shadow-2xl flex items-center gap-3">
+    <span class="w-2 h-2 rounded-full bg-gold"></span>
+    <span data-i18n="toast_sent">Thank you. Your inquiry has been received.</span>
+  </div>
+
+  <!-- JavaScript: Bilingual Engine, Interactive Territory Map, Aphorisms & Riddles -->
+  <script>
+    const translations = {
+      en: {
+        nav_about: "Group",
+        nav_ecosystem: "Businesses",
+        nav_territories: "Markets",
+        nav_doctrine: "Strategy",
+        nav_principles: "Principles",
+        principles_label: "Operating Principles",
+        principles_title: "Ambition is a direction. Discipline is the advantage.",
+        principles_intro: "Enduring advantage is earned through trust, accountability and respect for the rules of every market—not through shortcuts.",
+        principle1_title: "Regulatory responsibility",
+        principle1_desc: "Jurisdiction-by-jurisdiction review, appropriate licensing checks and marketing practices aligned with applicable rules.",
+        principle2_title: "Responsible gaming",
+        principle2_desc: "Player protection, transparent information, age controls and responsible-gambling safeguards wherever relevant.",
+        principle3_title: "Transparent partnerships",
+        principle3_desc: "Clear commercial relationships, honest disclosures and measurable standards across our partner ecosystem.",
+        nav_contact: "Contact",
+        nav_intelligence: "Intelligence",
+        nav_technology: "Technology",
+        nav_development: "Development",
+        nav_governance: "Governance",
+        intel_label: "Business Intelligence",
+        intel_title: "Understand the position. Test the assumptions. Then decide.",
+        intel_intro: "A decision discipline that brings market research, commercial evidence and risk signals together—so opportunities are judged on substance, not momentum.",
+        intel1_title: "Market & Competitive Intelligence",
+        intel1_desc: "Market mapping, competitor benchmarking, consumer trends and opportunity screening by jurisdiction.",
+        intel2_title: "Commercial Performance Analytics",
+        intel2_desc: "Frameworks for acquisition, conversion, cohort quality, retention, LTV, CAC and unit economics.",
+        intel3_title: "Risk & Regulatory Monitoring",
+        intel3_desc: "Structured monitoring of regulatory changes, operational exposure, fraud patterns and market-entry constraints.",
+        intel4_title: "Strategic Decision Support",
+        intel4_desc: "Decision briefs, scenario analysis and opportunity assessments to support disciplined growth choices.",
+        intel_note: "Analytical capabilities and frameworks are presented as areas of focus; specific tools, datasets and services depend on project scope and availability.",
+        tech_label: "Technology & Infrastructure",
+        tech_title: "Connected systems. Responsible architecture.",
+        tech_intro: "Technology themes spanning platform connectivity, data foundations, payment ecosystems and operational automation.",
+        tech1_title: "Platform & API Connectivity",
+        tech1_desc: "Integration architecture, game aggregation concepts, provider connectivity, documentation and service reliability considerations.",
+        tech2_title: "Payments & Financial Operations",
+        tech2_desc: "Payment-method landscape analysis, reconciliation workflows, transaction monitoring and fraud-prevention considerations.",
+        tech3_title: "Data Architecture & Reporting",
+        tech3_desc: "Measurement plans, data quality, reporting layers and dashboard requirements designed around clear business questions.",
+        tech4_title: "Automation & Operational Tools",
+        tech4_desc: "Workflow automation, monitoring concepts and internal tools that improve consistency, visibility and execution.",
+        tech_note: "No payment, platform, game-provider or technology partnership is implied unless separately identified and verified.",
+        dev_label: "Strategic Development",
+        dev_title: "Turn insight into position. Turn position into lasting value.",
+        dev_intro: "We assess the terrain, test the economics and choose partnerships for strategic fit before committing resources.",
+        dev1_title: "Venture & Business Design",
+        dev1_desc: "Business-model design, feasibility assessment, positioning and phased development roadmaps for new initiatives.",
+        dev2_title: "Partnerships & Corporate Development",
+        dev2_desc: "Exploration of strategic relationships with operators, technology providers, studios, media partners and specialist suppliers.",
+        dev3_title: "Research & Perspectives",
+        dev3_desc: "A future editorial space for market observations, sector explainers and strategic perspectives backed by sources.",
+        gov_label: "Governance & Trust",
+        gov_title: "Control the fundamentals. Protect the long view.",
+        gov_intro: "Clear authority, documented decisions and proportionate controls create the conditions for confident, accountable growth.",
+        gov1_title: "Corporate Governance",
+        gov1_desc: "Defined responsibilities, documented decisions, proportionate controls and clear separation between group-level oversight and venture operations.",
+        gov2_title: "Data Protection & Security",
+        gov2_desc: "Privacy-conscious data handling, access controls, security-by-design principles and respect for applicable data-protection requirements.",
+        gov3_title: "Integrity & Financial Crime Controls",
+        gov3_desc: "Where applicable, risk-based AML/KYC, sanctions screening, fraud prevention and escalation processes aligned with local obligations.",
+        gov_note: "These principles describe the intended governance approach and do not certify a particular control, audit, registration or compliance status.",
+
+        hero_tagline: "The strongest position is built before it is seen.",
+        hero_title: "Building businesses designed to shape what comes next.",
+        hero_subtitle: "An independent holding group building and connecting specialized iGaming businesses across selected international markets.",
+        hero_cta_primary: "Explore Our Ecosystem",
+        hero_cta_secondary: "Corporate Inquiries",
+
+        about_label: "About SAGYON",
+        about_title: "A House of Brands built with foresight, discipline and intent.",
+        about_quote: "“See the whole board. Understand the incentives. Move with purpose.”",
+        about_p1: "SAGYON iGaming Group is an independent holding group focused on building, developing and connecting specialized businesses across the iGaming ecosystem. Its House of Brands model gives each venture a distinct identity and clear mandate, while group-level direction keeps priorities aligned and resources focused.",
+        about_p2: "We do not confuse movement with progress. We build durable positions across paid acquisition, organic media, gaming technology and the long-term development of licensed operations.",
+        mission_label: "Mission",
+        mission_text: "Build focused businesses with clear advantages, disciplined execution and a long-term view of regulated iGaming markets.",
+        vision_label: "Vision",
+        vision_text: "Establish an internationally respected group known for sound judgment, deliberate expansion and enduring value.",
+        phil_card_label: "Philosophy",
+        phil_card_text: "Read the landscape. Choose the position. Execute with discipline.",
+
+        eco_label: "Our Ecosystem",
+        eco_title: "Four specialized business verticals.",
+        eco_note: "Four distinct businesses. Separate mandates. One coordinated group strategy.",
+        v1_badge: "B2B Agency",
+        v1_title: "Paid Media Agency",
+        v1_desc: "A performance acquisition business focused on paid media strategy, creative systems, landing pages and conversion measurement for eligible iGaming operators and B2B partners.",
+        v2_badge: "B2C / Affiliate",
+        v2_title: "SEO & Affiliate Media",
+        v2_desc: "An organic media business developing editorial properties, comparison experiences and search-led assets built around useful information, audience trust and qualified demand.",
+        v2_tag2: "Bonus Comparison",
+        v3_badge: "B2B Tech",
+        v3_title: "Game Aggregation",
+        v3_desc: "A B2B technology business focused on connecting game studios and operators through a unified aggregation layer, with security, reliability and integration discipline at its core.",
+        v3_tag1: "Game Aggregation",
+        v3_tag3: "Expansion Phase",
+        v4_badge: "B2C · Future Expansion",
+        v4_title: "iGaming Operations",
+        v4_desc: "The long-term development of proprietary gaming and entertainment brands, pursued only in markets where the required legal permissions and responsible-gaming safeguards are in place.",
+        v4_tag1: "Proprietary Brands",
+        v4_tag2: "Licensed Markets",
+        v4_tag3: "Responsible Gaming",
+
+        markets_label: "Strategic Territories",
+        markets_title: "Europe, Asia, United States & Canada.",
+        markets_desc: "Our strategic market interests span Europe, Asia, the United States, and Canada. Any activity is assessed market by market and undertaken only where legally permitted and appropriately authorized.",
+        map_legend: "Illustrative market references · hover for details",
+        mapNodes: [
+          { x: 145, y: 158, city: "Las Vegas", region: "United States" },
+          { x: 222, y: 138, city: "New Jersey", region: "United States" },
+          { x: 205, y: 108, city: "Toronto", region: "Canada" },
+          { x: 438, y: 104, city: "London", region: "Europe" },
+          { x: 465, y: 144, city: "Madrid", region: "Europe" },
+          { x: 512, y: 156, city: "Malta", region: "Europe" },
+          { x: 506, y: 86, city: "Stockholm", region: "Europe" },
+          { x: 758, y: 186, city: "Macau", region: "Asia" },
+          { x: 782, y: 205, city: "Manila", region: "Asia" },
+          { x: 738, y: 238, city: "Singapore", region: "Asia" }
+        ],
+        mapArcs: [
+          "M 222 138 Q 330 70 438 104",
+          "M 205 108 Q 355 40 506 86",
+          "M 438 104 Q 475 130 512 156",
+          "M 512 156 Q 635 120 758 186",
+          "M 758 186 Q 765 215 738 238"
+        ],
+        markets: [
+          { code: "EU", name: "Europe", subtitle: "Malta · London · Madrid · Stockholm", desc: "Mature, regulated core driving B2B partnerships, paid acquisition, and high-authority media assets." },
+          { code: "APAC", name: "Asia", subtitle: "Manila · Singapore · Macau", desc: "High-growth ecosystem focused on localized digital strategies, technology links, and strategic expansion." },
+          { code: "US", name: "United States", subtitle: "Las Vegas · New Jersey", desc: "Targeted performance marketing and compliant affiliate frameworks aligned with state-level regulations." },
+          { code: "CA", name: "Canada", subtitle: "Toronto", desc: "North American growth hub centering on organic positioning, bonus comparisons, and B2B services." }
+        ],
+
+        doctrine_label: "Principles of Strategy",
+        doctrine_title: "Strategic Doctrine & Riddles",
+        doctrine_subtitle: "Observe carefully. Disclose honestly. Commit selectively. Execute decisively.",
+        aphorism_header: "Aphorism on Strategy",
+        aphorisms: [
+          { quote: "“Power without judgment is noise. Judgment without action is wasted.”", author: "— SAGYON Principle" },
+          { quote: "“The first advantage is seeing the conditions others have not yet measured.”", author: "— SAGYON Principle" },
+          { quote: "“Do not pursue every opening. Build the position that makes the right opening matter.”", author: "— SAGYON Principle" },
+          { quote: "“A durable reputation is an asset. Spend it only on decisions worth defending.”", author: "— SAGYON Principle" }
+        ],
+        riddles_label: "Exercises in Foresight",
+        riddles_title: "Strategic Riddles",
+        riddles_hint: "Click any card to reveal or hide the answer",
+        riddle_reveal: "Reveal Answer",
+        riddle_hide: "Hide Answer",
+        riddles: [
+          {
+            num: "01",
+            tag: "Edge & Patience",
+            question: "What grows stronger every time it is played, never chases a loss, and wins without ever raising its voice?",
+            answer: "The House (Probability & Patience).",
+            takeaway: "In iGaming and enterprise building, discipline over time outperforms emotional bets."
+          },
+          {
+            num: "02",
+            tag: "Silent Leverage",
+            question: "I hold no cards and own no felt, yet I decide which tables stay full across borders. What am I?",
+            answer: "Distribution & Attention (Paid Media & SEO).",
+            takeaway: "Whoever directs the flow of players shapes the market without owning the table."
+          },
+          {
+            num: "03",
+            tag: "Discretion",
+            question: "The louder a rival announces their next move, the easier it is to outmaneuver them. Why does silence pay the highest odds?",
+            answer: "Because preparation creates options; discretion protects them.",
+            takeaway: "In a House of Brands, preparation comes before visibility and execution follows a clear mandate."
+          }
+        ],
+
+        contact_label: "Corporate Inquiries",
+        contact_title: "Start a conversation with SAGYON Group",
+        contact_subtitle: "We consider well-defined opportunities, serious B2B proposals and partnerships with a clear strategic rationale.",
+        form_name: "Full Name",
+        form_email: "Corporate Email",
+        form_interest: "Area of Interest",
+        opt_partnerships: "Strategic Partnerships",
+        opt_paid_media: "Paid Media Agency (B2B)",
+        opt_affiliates: "SEO & Affiliate Media",
+        opt_aggregation: "Game Aggregation (B2B Tech)",
+        opt_intelligence: "Business Intelligence & Analytics",
+        opt_technology: "Technology & Infrastructure",
+        opt_payments: "Payments & Financial Operations",
+        opt_governance: "Governance & Compliance",
+        opt_other: "General Corporate Inquiry",
+        form_message: "Message",
+        form_submit: "Send Inquiry",
+        toast_sent: "Preview only: connect a secure form endpoint to receive inquiries.",
+        form_privacy_note: "Please do not include sensitive personal or financial information. A privacy notice and secure form-processing endpoint must be configured before this form is published.",
+
+        footer_disclaimer: "SAGYON iGaming Group is an independent corporate holding entity. All affiliated commercial activities, marketing, and future gaming operations are strictly directed toward regulated and authorized jurisdictions.",
+        legal_link: "Legal & regulatory note",
+        privacy_link: "Privacy inquiries",
+        legal_note: "This website is corporate information only and is not an offer to provide gambling services. No license, authorization, office or operating presence is implied. Any regulated activity is subject to local law and required approvals.",
+        footer_rights: "All rights reserved."
+      },
+
+      es: {
+        nav_about: "Grupo",
+        nav_ecosystem: "Negocios",
+        nav_territories: "Mercados",
+        nav_doctrine: "Estrategia",
+        nav_principles: "Principios",
+        principles_label: "Principios Operativos",
+        principles_title: "La ambición marca el rumbo. La disciplina crea la ventaja.",
+        principles_intro: "La ventaja duradera se construye con confianza, responsabilidad y respeto por las reglas de cada mercado; nunca mediante atajos.",
+        principle1_title: "Responsabilidad regulatoria",
+        principle1_desc: "Análisis jurisdicción por jurisdicción, verificación de licencias y prácticas de marketing alineadas con la normativa aplicable.",
+        principle2_title: "Juego responsable",
+        principle2_desc: "Protección del jugador, información transparente, controles de edad y medidas de juego responsable cuando correspondan.",
+        principle3_title: "Alianzas transparentes",
+        principle3_desc: "Relaciones comerciales claras, divulgaciones honestas y estándares medibles en todo nuestro ecosistema de socios.",
+        nav_contact: "Contacto",
+        nav_intelligence: "Inteligencia",
+        nav_technology: "Tecnología",
+        nav_development: "Desarrollo",
+        nav_governance: "Gobierno",
+        intel_label: "Business Intelligence",
+        intel_title: "Comprender la posición. Poner a prueba las hipótesis. Después decidir.",
+        intel_intro: "Una disciplina de decisión que reúne investigación de mercado, evidencia comercial y señales de riesgo para evaluar oportunidades por su fundamento, no por su impulso.",
+        intel1_title: "Inteligencia de Mercado y Competencia",
+        intel1_desc: "Mapeo de mercados, análisis comparativo de competidores, tendencias de consumo y evaluación de oportunidades por jurisdicción.",
+        intel2_title: "Analítica de Rendimiento Comercial",
+        intel2_desc: "Marcos de análisis para adquisición, conversión, calidad de cohortes, retención, LTV, CAC y economía unitaria.",
+        intel3_title: "Monitoreo Regulatorio y de Riesgos",
+        intel3_desc: "Seguimiento estructurado de cambios regulatorios, exposición operativa, patrones de fraude y restricciones de entrada a mercados.",
+        intel4_title: "Apoyo a Decisiones Estratégicas",
+        intel4_desc: "Informes ejecutivos, análisis de escenarios y evaluación de oportunidades para respaldar decisiones de crecimiento disciplinadas.",
+        intel_note: "Las capacidades y metodologías analíticas se presentan como áreas de enfoque; las herramientas, fuentes de datos y servicios concretos dependen del alcance y disponibilidad de cada proyecto.",
+        tech_label: "Tecnología e Infraestructura",
+        tech_title: "Sistemas conectados. Arquitectura responsable.",
+        tech_intro: "Áreas tecnológicas que abarcan conectividad de plataformas, fundamentos de datos, ecosistemas de pago y automatización operativa.",
+        tech1_title: "Conectividad de Plataformas y APIs",
+        tech1_desc: "Arquitectura de integraciones, conceptos de agregación de juegos, conexión con proveedores, documentación y criterios de confiabilidad.",
+        tech2_title: "Pagos y Operaciones Financieras",
+        tech2_desc: "Análisis de métodos de pago, procesos de conciliación, monitoreo de transacciones y consideraciones de prevención de fraude.",
+        tech3_title: "Arquitectura de Datos e Informes",
+        tech3_desc: "Planes de medición, calidad de datos, capas de reporting y requisitos de dashboards basados en preguntas concretas del negocio.",
+        tech4_title: "Automatización y Herramientas Operativas",
+        tech4_desc: "Automatización de flujos, conceptos de monitoreo y herramientas internas para mejorar consistencia, visibilidad y ejecución.",
+        tech_note: "No se presume ninguna alianza con proveedores de pagos, plataformas, estudios de juegos o empresas tecnológicas salvo que se identifique y verifique por separado.",
+        dev_label: "Desarrollo Estratégico",
+        dev_title: "Convertir información en posición. Y posición en valor duradero.",
+        dev_intro: "Analizamos el terreno, ponemos a prueba la economía del proyecto y seleccionamos alianzas por su encaje estratégico antes de comprometer recursos.",
+        dev1_title: "Diseño de Negocios y Nuevos Proyectos",
+        dev1_desc: "Diseño de modelos de negocio, evaluación de viabilidad, posicionamiento y hojas de ruta de desarrollo por etapas.",
+        dev2_title: "Alianzas y Desarrollo Corporativo",
+        dev2_desc: "Exploración de relaciones estratégicas con operadores, proveedores tecnológicos, estudios, medios y proveedores especializados.",
+        dev3_title: "Investigación y Perspectivas",
+        dev3_desc: "Un futuro espacio editorial para observaciones de mercado, explicaciones sectoriales y perspectivas estratégicas respaldadas por fuentes.",
+        gov_label: "Gobierno Corporativo y Confianza",
+        gov_title: "Dominar los fundamentos. Proteger la visión de largo plazo.",
+        gov_intro: "Autoridad clara, decisiones documentadas y controles proporcionales crean las condiciones para crecer con criterio y responsabilidad.",
+        gov1_title: "Gobierno Corporativo",
+        gov1_desc: "Responsabilidades definidas, decisiones documentadas, controles proporcionales y separación clara entre supervisión del grupo y operación de cada negocio.",
+        gov2_title: "Protección de Datos y Seguridad",
+        gov2_desc: "Tratamiento responsable de datos, controles de acceso, principios de seguridad desde el diseño y respeto por los requisitos de protección de datos aplicables.",
+        gov3_title: "Integridad y Controles contra Delitos Financieros",
+        gov3_desc: "Cuando corresponda, procesos basados en riesgo de AML/KYC, revisión de sanciones, prevención de fraude y escalamiento conforme a las obligaciones locales.",
+        gov_note: "Estos principios describen el enfoque de gobierno previsto y no certifican controles, auditorías, registros ni un estado de cumplimiento específico.",
+
+        hero_tagline: "La posición más sólida se construye antes de hacerse visible.",
+        hero_title: "Construimos negocios preparados para definir lo que viene.",
+        hero_subtitle: "Un holding independiente que desarrolla y conecta negocios especializados de iGaming en mercados seleccionados de Latinoamérica y España.",
+        hero_cta_primary: "Explorar Ecosistema",
+        hero_cta_secondary: "Contacto Corporativo",
+
+        about_label: "Sobre SAGYON",
+        about_title: "Un modelo House of Brands guiado por visión, disciplina y propósito.",
+        about_quote: "“Comprender el tablero. Leer los incentivos. Actuar con propósito.”",
+        about_p1: "SAGYON iGaming Group es un holding independiente enfocado en desarrollar, estructurar y conectar negocios especializados dentro del ecosistema iGaming. Su modelo House of Brands otorga a cada vertical una identidad y un mandato propios, mientras la dirección del grupo mantiene alineadas las prioridades y concentra los recursos donde generan mayor valor.",
+        about_p2: "No confundimos movimiento con progreso. Construimos posiciones duraderas en adquisición paga, medios orgánicos, tecnología de juego y el desarrollo a largo plazo de operaciones debidamente autorizadas.",
+        mission_label: "Misión",
+        mission_text: "Crear negocios enfocados, con ventajas claras, ejecución disciplinada y visión de largo plazo en mercados regulados.",
+        vision_label: "Visión",
+        vision_text: "Consolidar un grupo reconocido internacionalmente por su criterio, expansión deliberada y creación de valor duradero.",
+        phil_card_label: "Filosofía",
+        phil_card_text: "Leer el escenario. Elegir la posición. Ejecutar con disciplina.",
+
+        eco_label: "Nuestro Ecosistema",
+        eco_title: "Cuatro verticales de negocio especializadas.",
+        eco_note: "Cuatro negocios diferenciados. Mandatos propios. Una estrategia de grupo coordinada.",
+        v1_badge: "Agencia B2B",
+        v1_title: "Agencia de Paid Media",
+        v1_desc: "Un negocio de adquisición de rendimiento enfocado en estrategia de medios pagos, sistemas creativos, landing pages y medición de conversiones para operadores habilitados y socios B2B.",
+        v2_badge: "B2C / Afiliación",
+        v2_title: "SEO y Marketing de Afiliación",
+        v2_desc: "Un negocio de medios orgánicos que desarrolla propiedades editoriales, experiencias comparativas y activos de búsqueda basados en información útil, confianza de audiencia y demanda cualificada.",
+        v2_tag2: "Comparador de Bonos",
+        v3_badge: "Tecnología B2B",
+        v3_title: "Agregador de Juegos",
+        v3_desc: "Un negocio tecnológico B2B enfocado en conectar estudios de juegos y operadores mediante una capa unificada de agregación, con seguridad, confiabilidad y rigor de integración.",
+        v3_tag1: "Agregador de Juegos",
+        v3_tag3: "Fase de Expansión",
+        v4_badge: "B2C · Expansión Futura",
+        v4_title: "Operaciones de iGaming",
+        v4_desc: "Desarrollo a largo plazo de marcas propias de juego y entretenimiento, únicamente en mercados donde existan las autorizaciones legales y las salvaguardas de juego responsable necesarias.",
+        v4_tag1: "Marcas Propias",
+        v4_tag2: "Mercados con Licencia",
+        v4_tag3: "Juego Responsable",
+
+        markets_label: "Territorios Estratégicos",
+        markets_title: "Especializados en Latam y España.",
+        markets_desc: "Nuestro foco estratégico está en América Latina y España. Cada actividad se evalúa según la normativa local y solo se desarrolla cuando está legalmente permitida y cuenta con las autorizaciones correspondientes.",
+        map_legend: "Referencias ilustrativas de mercado · pasa el cursor para ver detalles",
+        mapNodes: [
+          { x: 465, y: 144, city: "Madrid", region: "España" },
+          { x: 478, y: 136, city: "Barcelona", region: "España" },
+          { x: 178, y: 204, city: "Ciudad de México", region: "Latam" },
+          { x: 242, y: 256, city: "Bogotá", region: "Latam" },
+          { x: 238, y: 300, city: "Lima", region: "Latam" },
+          { x: 312, y: 326, city: "São Paulo", region: "Latam" },
+          { x: 274, y: 376, city: "Buenos Aires", region: "Latam" },
+          { x: 288, y: 368, city: "Montevideo", region: "Latam" }
+        ],
+        mapArcs: [
+          "M 465 144 Q 330 140 178 204",
+          "M 465 144 Q 370 190 242 256",
+          "M 465 144 Q 400 245 312 326",
+          "M 242 256 Q 260 320 288 368"
+        ],
+        markets: [
+          { code: "ES", name: "España", subtitle: "Madrid · Barcelona", desc: "Mercado europeo regulado donde impulsamos alianzas B2B, campañas de rendimiento y activos editoriales de autoridad." },
+          { code: "LATAM", name: "Latinoamérica", subtitle: "CDMX · Bogotá · Lima · São Paulo · Buenos Aires · Montevideo", desc: "Ecosistema de alto crecimiento con estrategias de adquisición, localización y afiliación adaptadas a cada jurisdicción." }
+        ],
+
+        doctrine_label: "Principios de Estrategia",
+        doctrine_title: "Doctrina Estratégica y Adivinanzas",
+        doctrine_subtitle: "Observar con atención. Comunicar con honestidad. Comprometerse con criterio. Ejecutar con determinación.",
+        aphorism_header: "Aforismo Estratégico",
+        aphorisms: [
+          { quote: "“El poder sin criterio es ruido. El criterio sin acción se desperdicia.”", author: "— Principio SAGYON" },
+          { quote: "“La primera ventaja consiste en detectar lo que otros todavía no han medido.”", author: "— Principio SAGYON" },
+          { quote: "“No persigas cada oportunidad. Construye la posición que haga valiosa la oportunidad correcta.”", author: "— Principio SAGYON" },
+          { quote: "“La reputación es un activo. Arriesgala solo por decisiones que puedas defender.”", author: "— Principio SAGYON" }
+        ],
+        riddles_label: "Ejercicios de Criterio",
+        riddles_title: "Adivinanzas Estratégicas",
+        riddles_hint: "Haz clic en cada tarjeta para revelar u ocultar la respuesta",
+        riddle_reveal: "Revelar Respuesta",
+        riddle_hide: "Ocultar Respuesta",
+        riddles: [
+          {
+            num: "01",
+            tag: "Ventaja y Paciencia",
+            question: "¿Qué se fortalece cada vez que se juega, nunca persigue una pérdida y gana sin alzar jamás la voz?",
+            answer: "La Casa (Probabilidad y Paciencia).",
+            takeaway: "En el iGaming y en los negocios, la disciplina en el tiempo supera a las apuestas emocionales."
+          },
+          {
+            num: "02",
+            tag: "Poder Silencioso",
+            question: "No sostengo cartas ni tengo fichas en el paño, pero decido qué mesas se llenan más allá de las fronteras. ¿Qué soy?",
+            answer: "La Distribución y Atención (Paid Media y SEO).",
+            takeaway: "Quien dirige el flujo de jugadores moldea el mercado sin necesitar ser dueño de la mesa."
+          },
+          {
+            num: "03",
+            tag: "Discreción",
+            question: "Cuanto más fuerte anuncia un rival su próxima jugada, más fácil es superarlo. ¿Por qué el silencio paga las mejores cuotas?",
+            answer: "Porque la preparación crea opciones y la discreción las protege.",
+            takeaway: "En un modelo House of Brands, la preparación precede a la visibilidad y la ejecución responde a un mandato claro."
+          }
+        ],
+
+        contact_label: "Contacto Corporativo",
+        contact_title: "Inicia una conversación con SAGYON Group",
+        contact_subtitle: "Evaluamos oportunidades bien definidas, propuestas B2B serias y alianzas con una razón estratégica clara.",
+        form_name: "Nombre Completo",
+        form_email: "Correo Corporativo",
+        form_interest: "Área de Interés",
+        opt_partnerships: "Alianzas Estratégicas",
+        opt_paid_media: "Agencia de Paid Media (B2B)",
+        opt_affiliates: "SEO y Marketing de Afiliación",
+        opt_aggregation: "Agregador de Juegos (Tech B2B)",
+        opt_intelligence: "Business Intelligence y Analítica",
+        opt_technology: "Tecnología e Infraestructura",
+        opt_payments: "Pagos y Operaciones Financieras",
+        opt_governance: "Gobierno Corporativo y Cumplimiento",
+        opt_other: "Consulta Corporativa General",
+        form_message: "Mensaje",
+        form_submit: "Enviar Consulta",
+        toast_sent: "Vista previa: conecta un formulario seguro para recibir consultas.",
+        form_privacy_note: "No incluyas información personal o financiera sensible. Antes de publicar este formulario, configura un aviso de privacidad y un sistema seguro para procesar consultas.",
+
+        footer_disclaimer: "SAGYON iGaming Group presenta una visión corporativa de sus áreas de enfoque e intereses de desarrollo empresarial. Las referencias a servicios, capacidades, alianzas u operaciones futuras no implican que estén actualmente activas. Las actividades reguladas solo se realizan cuando están legalmente permitidas y cuentan con las autorizaciones correspondientes.",
+        legal_link: "Nota legal y regulatoria",
+        privacy_link: "Consultas de privacidad",
+        legal_note: "Este sitio contiene información corporativa y no constituye una oferta de servicios de juego. No implica la existencia de licencias, autorizaciones, oficinas ni operaciones en ningún territorio. Toda actividad regulada está sujeta a la legislación local y a las aprobaciones correspondientes.",
+        footer_rights: "Todos los derechos reservados."
+      }
+    };
+
+    let currentLang = 'en';
+    let currentAphorism = 0;
+
+    function showTooltip(event, city, region) {
+      const tooltip = document.getElementById('map-tooltip');
+      document.getElementById('tooltip-city').textContent = city;
+      document.getElementById('tooltip-region').textContent = region;
+      tooltip.style.left = `${event.clientX + 14}px`;
+      tooltip.style.top = `${event.clientY - 18}px`;
+      tooltip.classList.remove('opacity-0');
+      tooltip.classList.add('opacity-100');
+    }
+
+    function hideTooltip() {
+      const tooltip = document.getElementById('map-tooltip');
+      tooltip.classList.remove('opacity-100');
+      tooltip.classList.add('opacity-0');
+    }
+
+    function renderWorldMap(lang) {
+      const arcsGroup = document.getElementById('map-arcs');
+      const nodesGroup = document.getElementById('map-nodes');
+      const data = translations[lang];
+
+      arcsGroup.innerHTML = data.mapArcs.map(d => `
+        <path d="${d}" fill="none" stroke="rgba(56, 189, 248, 0.28)" stroke-width="1.2" stroke-dasharray="4 5" />
+      `).join('');
+
+      nodesGroup.innerHTML = data.mapNodes.map((n, i) => `
+        <g class="cursor-pointer" tabindex="0" role="img" aria-label="${n.city}, ${n.region}" data-city="${n.city}" data-region="${n.region}">
+          <circle cx="${n.x}" cy="${n.y}" r="8" fill="rgba(56, 189, 248, 0.26)" class="map-pulse" style="animation-delay:${(i % 5) * 0.45}s;" />
+          <circle cx="${n.x}" cy="${n.y}" r="4" fill="#38bdf8" stroke="#07090e" stroke-width="1.5" />
+        </g>
+      `).join('');
+      nodesGroup.querySelectorAll('[data-city]').forEach(node => {
+        const reveal = event => showTooltip(event, node.dataset.city, node.dataset.region);
+        node.addEventListener('mouseenter', reveal);
+        node.addEventListener('mousemove', reveal);
+        node.addEventListener('mouseleave', hideTooltip);
+        node.addEventListener('focus', () => {
+          const box = node.getBoundingClientRect();
+          showTooltip({clientX: box.left + box.width / 2, clientY: box.top}, node.dataset.city, node.dataset.region);
+        });
+        node.addEventListener('blur', hideTooltip);
+      });
+      startConquest(lang);
+    }
+
+    // Conquest animation: expands from a base to the nearest unclaimed city
+    function princeSvg(symbol) {
+      return `<path d="M-4 -18 L-13 1 Q-6 4 2 0 L4 -18Z" fill="#8b1e2d"/>
+              <path d="M-5 -18 H5 L7 -4 H-7Z" fill="#1e2a4a" stroke="#c5a059"/>
+              <path d="M-3 -4 L-4 4 M3 -4 L5 4" stroke="#e2e8f0" stroke-width="2.5"/>
+              <circle cy="-23" r="5.5" fill="#f1c7a1"/>
+              <path d="M-6 -27 L-7 -36 L-3 -31 L0 -38 L3 -31 L7 -36 L6 -27Z" fill="#f2c14e"/>
+              <path d="M4 -13 L13 -17" stroke="#f1c7a1" stroke-width="2.5"/>
+              <circle cx="16" cy="-22" r="8" fill="#fff" stroke="#c5a059"/>
+              <text x="16" y="-18" text-anchor="middle" font-size="12" fill="#8b1e2d">${symbol}</text>`;
+    }
+
+    let conquestFrame = 0;
+    function startConquest(lang) {
+      cancelAnimationFrame(conquestFrame);
+      const nodes = translations[lang].mapNodes;
+      const nodesGroup = document.getElementById('map-nodes');
+      let layer = document.getElementById('map-conquest');
+      if (!layer) {
+        layer = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        layer.id = 'map-conquest';
+        layer.setAttribute('pointer-events', 'none');
+        nodesGroup.parentNode.appendChild(layer);
+      }
+      const base = nodes.find(n => n.city === 'Montevideo') || nodes[0];
+      const owned = [base], left = nodes.filter(n => n !== base), moves = [];
+      while (left.length) {
+        let best;
+        owned.forEach(a => left.forEach(b => {
+          const d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (!best || d < best.d) best = { a, b, d };
+        }));
+        moves.push(best);
+        owned.push(best.b);
+        left.splice(left.indexOf(best.b), 1);
+      }
+      const label = lang === 'es' ? 'Territorios conquistados' : 'Territories claimed';
+      const flag = n => `<circle cx="${n.x}" cy="${n.y}" r="5" fill="#c5a059" stroke="#fff" stroke-width="1"/>`;
+      const curve = m => ({ cx: (m.a.x + m.b.x) / 2, cy: (m.a.y + m.b.y) / 2 - m.d * 0.3 });
+      const path = m => `M${m.a.x} ${m.a.y} Q${curve(m).cx} ${curve(m).cy} ${m.b.x} ${m.b.y}`;
+      const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const STEP = 1500, PAUSE = 6000;
+      let start;
+      function draw(time) {
+        start = start ?? time;
+        const t = still ? moves.length * STEP : (time - start) % (moves.length * STEP + PAUSE);
+        const done = Math.min(moves.length, Math.floor(t / STEP));
+        let html = flag(base);
+        moves.slice(0, done).forEach(m => {
+          html += `<path d="${path(m)}" stroke="#c5a059" stroke-width="1.5" fill="none" opacity="0.7"/>` + flag(m.b);
+        });
+        if (done > 0 && done < moves.length) {
+          const p = (t % STEP) / STEP, n = moves[done - 1].b;
+          html += `<circle cx="${n.x}" cy="${n.y}" r="${5 + p * 20}" fill="none" stroke="#c5a059" opacity="${1 - p}"/>`;
+        }
+        if (done < moves.length) {
+          // The prince walks to the next target carrying its game
+          const m = moves[done], p = (t % STEP) / STEP, c = curve(m), q = 1 - p;
+          const x = q * q * m.a.x + 2 * q * p * c.cx + p * p * m.b.x;
+          const y = q * q * m.a.y + 2 * q * p * c.cy + p * p * m.b.y;
+          html += `<path d="${path(m)}" stroke="#c5a059" stroke-width="1.5" fill="none" pathLength="1" stroke-dasharray="${p} 1"/>`
+            + `<g transform="translate(${x} ${y - (still ? 0 : Math.abs(Math.sin(p * Math.PI * 6)) * 3)}) scale(${m.b.x < m.a.x ? -1 : 1} 1)">${princeSvg('♠')}</g>`;
+        }
+        if (done > 0) {
+          // Pop-up with a game image over the city just reached
+          const games = [['🎰','SLOTS'], ['🃏','BLACKJACK'], ['🎥','LIVE CASINO'], ['🪙', lang === 'es' ? 'PÓKER' : 'POKER'], ['🎲', lang === 'es' ? 'DADOS' : 'DICE'], ['🎡', lang === 'es' ? 'RULETA' : 'ROULETTE']];
+          const [icon, name] = games[(done - 1) % games.length];
+          const n = moves[done - 1].b;
+          const age = still ? STEP : t - (done - 1) * STEP - STEP;
+          const grow = still ? 1 : Math.min(1, Math.max(0, age) / 220);
+          html += `<g transform="translate(${n.x} ${Math.max(62, n.y - 40)}) scale(${grow})">
+            <rect x="-42" y="-30" width="84" height="56" rx="10" fill="#0d1118" stroke="#c5a059" stroke-width="1.5"/>
+            <text y="2" text-anchor="middle" font-size="26">${icon}</text>
+            <text y="18" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1" fill="#fff">${name}</text></g>`;
+        }
+        if (done === moves.length) {
+          // Finale: the crowned king jumps for joy and speaks
+          const jump = still ? 0 : Math.abs(Math.sin((t - moves.length * STEP) / 220)) * 28;
+          const words = lang === 'es'
+            ? ['♠ Quien juega con paciencia,', 'conquista sin ruido. ♦']
+            : ['♠ Play with patience,', 'conquer without noise. ♦'];
+          html += `<g transform="translate(500 ${420 - jump}) scale(1.8)">${princeSvg('♛')}</g>
+            <rect x="350" y="265" width="300" height="62" rx="14" fill="#0d1118" stroke="#c5a059" stroke-width="2"/>
+            <text x="500" y="291" text-anchor="middle" font-size="17" fill="#fff">${words[0]}</text>
+            <text x="500" y="314" text-anchor="middle" font-size="17" fill="#fff">${words[1]}</text>`;
+        }
+        html += `<text x="500" y="455" text-anchor="middle" fill="#c5a059" font-size="14" letter-spacing="2">${label}: ${done + 1} / ${nodes.length}</text>`;
+        layer.innerHTML = html;
+        if (!still) conquestFrame = requestAnimationFrame(draw);
+      }
+      conquestFrame = requestAnimationFrame(draw);
+    }
+
+    function renderMarkets(lang) {
+      const grid = document.getElementById('markets-grid');
+      const items = translations[lang].markets;
+      grid.className = lang === 'es'
+        ? "grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 reveal visible"
+        : "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal visible";
+
+      grid.innerHTML = items.map(item => `
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center px-3 py-1 rounded-md bg-white/[0.05] border border-white/10 text-[11px] font-mono tracking-widest text-gold mb-4">
+              ${item.code}
+            </div>
+            <h3 class="text-xl font-medium text-white mb-1">${item.name}</h3>
+            <div class="text-[11px] font-mono uppercase tracking-wider text-cyanIce/80 mb-3">${item.subtitle}</div>
+            <p class="text-sm text-silverMuted font-light leading-relaxed">${item.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAphorism(index) {
+      currentAphorism = index;
+      const item = translations[currentLang].aphorisms[index];
+      const qEl = document.getElementById('aphorism-quote');
+      const aEl = document.getElementById('aphorism-author');
+
+      qEl.style.opacity = '0';
+      aEl.style.opacity = '0';
+
+      setTimeout(() => {
+        const symbol = ['♠', '♥', '♦', '♣'][index];
+        document.getElementById('aphorism-prince').innerHTML = princeSvg(symbol);
+        qEl.textContent = `${symbol} ${item.quote} ${symbol}`;
+        aEl.textContent = item.author;
+        qEl.style.opacity = '1';
+        aEl.style.opacity = '1';
+      }, 200);
+
+      for (let i = 0; i < 4; i++) {
+        const dot = document.getElementById(`aph-dot-${i}`);
+        if (dot) {
+          dot.className = i === index
+            ? "w-9 h-1 rounded-full bg-gold transition-all duration-300"
+            : "w-9 h-1 rounded-full bg-white/15 hover:bg-white/30 transition-all duration-300";
+        }
+      }
+    }
+
+    function selectAphorism(index) {
+      renderAphorism(index);
+    }
+
+    function toggleRiddle(idx) {
+      const answerEl = document.getElementById(`riddle-answer-${idx}`);
+      const labelEl = document.getElementById(`riddle-label-${idx}`);
+      const signEl = document.getElementById(`riddle-sign-${idx}`);
+      const isOpen = answerEl.classList.contains('open');
+      const card = answerEl.closest('[role=button]');
+
+      if (isOpen) {
+        answerEl.classList.remove('open');
+        labelEl.textContent = translations[currentLang].riddle_reveal;
+        signEl.textContent = '+';
+        card.setAttribute('aria-expanded', 'false');
+      } else {
+        answerEl.classList.add('open');
+        labelEl.textContent = translations[currentLang].riddle_hide;
+        signEl.textContent = '−';
+        card.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function renderRiddles(lang) {
+      const container = document.getElementById('riddles-grid');
+      const riddles = translations[lang].riddles;
+      const revealText = translations[lang].riddle_reveal;
+
+      container.innerHTML = riddles.map((r, idx) => `
+        <div role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleRiddle(${idx})}" onclick="toggleRiddle(${idx})" class="glass-card rounded-2xl p-7 cursor-pointer flex flex-col justify-between group select-none">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-mono tracking-widest text-gold">${r.num}</span>
+              <span class="text-[10px] font-mono uppercase tracking-wider text-silverMuted border border-white/10 rounded-full px-3 py-1 bg-white/[0.03]">${r.tag}</span>
+            </div>
+            <p class="font-serif italic text-lg text-slate-100 leading-relaxed">“${r.question}”</p>
+            <div id="riddle-answer-${idx}" class="riddle-answer border-t border-white/10 pt-4">
+              <div class="text-sm font-medium text-cyanIce mb-1.5">${r.answer}</div>
+              <p class="text-xs text-silverMuted font-light leading-relaxed">${r.takeaway}</p>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/[0.05] flex items-center justify-between text-[11px] font-mono uppercase tracking-widest text-silverMuted group-hover:text-white transition-colors">
+            <span id="riddle-label-${idx}">${revealText}</span>
+            <span id="riddle-sign-${idx}" class="text-gold text-base leading-none">+</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnEn = document.getElementById('btn-en');
+      const btnEs = document.getElementById('btn-es');
+      btnEn.setAttribute('aria-pressed', String(lang === 'en'));
+      btnEs.setAttribute('aria-pressed', String(lang === 'es'));
+      if (lang === 'en') {
+        btnEn.className = "px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 bg-platinum text-obsidian";
+        btnEs.className = "px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 text-silverMuted hover:text-white";
+      } else {
+        btnEs.className = "px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 bg-platinum text-obsidian";
+        btnEn.className = "px-3 py-1 rounded-full text-xs font-medium tracking-wider transition-all duration-200 text-silverMuted hover:text-white";
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      document.getElementById('message').placeholder = lang === 'en'
+        ? "Tell us about your project or inquiry..."
+        : "Cuéntanos sobre tu proyecto o consulta...";
+
+      renderWorldMap(lang);
+      renderMarkets(lang);
+      renderAphorism(currentAphorism);
+      renderRiddles(lang);
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      // This standalone HTML has no delivery backend configured. Do not claim an inquiry was sent.
+      const toast = document.getElementById('toast');
+      const toastText = toast.querySelector('[data-i18n="toast_sent"]');
+      toastText.textContent = currentLang === 'en'
+        ? 'Preview only: connect a secure form endpoint to receive inquiries.'
+        : 'Vista previa: conecta un formulario seguro para recibir consultas.';
+      toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 5200);
+    }
+
+    // Scroll Reveal Observer
+    const observer = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 }) : null;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      setLanguage('en');
+      document.querySelectorAll('.reveal').forEach(el => observer ? observer.observe(el) : el.classList.add('visible'));
+
+      // Auto-rotate strategic aphorisms every 7 seconds
+      setInterval(() => {
+        renderAphorism((currentAphorism + 1) % 4);
+      }, 7000);
+    });
+  </script>
+</body>
+</html>
